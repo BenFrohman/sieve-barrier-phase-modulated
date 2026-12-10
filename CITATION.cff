@@ -31,3 +31,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24064751"
     description: "Concept DOI (all versions)."
+  - type: doi
+    value: 10.5281/zenodo.24810466
+    description: 'Zenodo current version v2.1 (2026-12-03): On the Local Commutation Limits of Phase-Modulated Sieve Operators'
