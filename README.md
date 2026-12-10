@@ -97,3 +97,9 @@ mathematical certificate. The current PDF is built by CI; engine
 differences can change those bytes, so the current PDF is not pin-hashed.
 The published 8 November PDF remains pin-hashed under
 `paper/archive/2026-11-08/`.
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- On the Local Commutation Limits of Phase-Modulated Sieve Operators: concept DOI (all versions) [10.5281/zenodo.24064751](https://doi.org/10.5281/zenodo.24064751); current version v2.1 (2026-12-03) [10.5281/zenodo.24810466](https://doi.org/10.5281/zenodo.24810466).
