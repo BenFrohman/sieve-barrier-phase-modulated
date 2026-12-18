@@ -4,9 +4,7 @@
 ([ORCID 0009-0006-7068-3718](https://orcid.org/0009-0006-7068-3718)),
 Independent Researcher, Texas, United States.
 
-**Status: this is a no-go result. It is not a proof of the twin-prime
-conjecture, and it does not claim an improvement on the established
-unconditional bound \(H_1\le 246\).**
+This note establishes a local no-go result for phase-modulated contour and penalty weights relative to Maynard–Tao (it does not improve the unconditional bound \(H_1 \le 246\)).
 
 Phase-modulated contour operators built from truncated prime-factor
 counts, with a phase that depends on \(n\) only through a fixed modulus
